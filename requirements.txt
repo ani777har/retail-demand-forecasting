@@ -1,0 +1,9 @@
+pandas
+numpy
+pyarrow
+lightgbm
+scikit-learn
+statsmodels
+matplotlib
+streamlit
+pytest
